@@ -1,4 +1,12 @@
 papers:
+  - title: "ToaSt: Touch as A State for Agentic Robot Manipulation"
+    authors: |
+      Jaewon Youm<sup>*</sup>,
+      <u><strong>Jimin Lee</strong></u><sup>*</sup>,
+      [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)
+    venue: "Preprint"
+    selected: y
+
   - title: "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models"
     authors: |
       [Hojin Jeon](https://www.linkedin.com/in/jeon-hojin-56695a18b/?locale=en_US)<sup>*</sup>,
