@@ -4,6 +4,7 @@ papers:
       Jaewon Youm<sup>*</sup>,
       <u><strong>Jimin Lee</strong></u><sup>*</sup>,
       [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html)
+    thumbnail: "assets/papers/ToaSt.png"
     selected: y
 
   - title: "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models"
